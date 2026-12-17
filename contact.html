@@ -28,18 +28,20 @@
             <h2>Preorders and Inquiries</h2>
             <p>Have a question or want to preorder your favorite baked goods? Complete the form below.</p>
 
-            <form action="#" method="post">
+            <form id="contact-form" action="#" method="post" novalidate>
                 <fieldset>
                     <legend>Customer Information</legend>
 
                     <p>
                         <label for="name">Full Name:</label>
                         <input type="text" id="name" name="name" required>
+                        <small id="name-error" style="color: darkred;"></small>
                     </p>
 
                     <p>
                         <label for="email">Email Address:</label>
                         <input type="email" id="email" name="email" required>
+                        <small id="email-error" style="color: darkred;"></small>
                     </p>
                 </fieldset>
 
@@ -90,6 +92,6 @@
     <footer>
         <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
